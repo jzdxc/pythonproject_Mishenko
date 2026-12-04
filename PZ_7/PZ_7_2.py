@@ -29,3 +29,4 @@ while True:
     except Exception as err:
         print(f"Произошла непредвиденная ошибка: {err}")
         break
+
